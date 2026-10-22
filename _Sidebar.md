@@ -19,6 +19,7 @@
 - [Kidney](Example-Kidney)
 - [Brain](Example-Brain)
 - [Liver](Example-Liver)
+- [Endocrine system](Example-Endocrine)
 - [Case study: endocrine talk](Case-study-endocrine-system-talk)
 
 **Quality**

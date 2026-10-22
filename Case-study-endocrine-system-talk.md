@@ -115,3 +115,5 @@ The afferent path runs from the ear to the brainstem, under and behind the hemis
 - `B.place` and the exported `HEART_PARTS` make the examples reusable inside a larger specimen, at another scale and orientation.
 - A whole system (an Epic in the skill's terms) is possible with the kit as it is, but it is a long build: many fields per view, seven views, about 2.9 MB of page.
 - Cutting vessels into seam pieces is the general answer to painter's order in a crowded specimen.
+
+The figure alone, without the presenter layer and in English and Spanish, ships as the [endocrine system example](Example-Endocrine).
