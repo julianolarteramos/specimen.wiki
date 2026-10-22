@@ -21,6 +21,25 @@ On Linux the scripts start Chrome with `--no-sandbox`, and on Windows with `--do
 
 specimen is an [Agent Skill](https://agentskills.io): a folder with `SKILL.md` at its root. The repository is that folder.
 
+### As a Claude Code plugin
+
+The repository is also a plugin marketplace named `specimen` with one plugin, `specimen`. In a Claude Code session:
+
+```text
+/plugin marketplace add julianolarteramos/specimen
+/plugin install specimen@specimen
+```
+
+Or in one step from your shell (Claude Code 2.1.275 or later):
+
+```sh
+claude plugin install specimen --marketplace julianolarteramos/specimen
+```
+
+Claude Code puts the plugin's name in front of its skills, so the skill runs as `/specimen:specimen`; Claude also loads it on its own when you ask for an anatomical figure. To update, run `/plugin marketplace update specimen` and then `/plugin update specimen@specimen`: the plugin has no fixed version, so each update brings the latest commit. The plugin copies the whole repository, examples included, into Claude Code's plugin cache.
+
+The repository has no `plugin.json`, on purpose: a clone into a skills folder (below) still loads as the plain `/specimen` skill.
+
 ### With the skills CLI
 
 ```sh
@@ -47,11 +66,12 @@ To update, run `git pull` inside that folder. Claude Code picks up new skills in
 
 ### Per project or per user?
 
-| | Project (`.claude/skills/specimen`) | User (`~/.claude/skills/specimen`) |
-|---|---|---|
-| Who sees it | Everyone who opens that project | You, in every project |
-| Kit imports from a figure | Short relative path, e.g. `../../.claude/skills/specimen/kit/blob.mjs` | An absolute path, or copy `kit/` next to the figure |
-| Good for | A course or a repo of figures that should build anywhere | Trying the skill, one-off figures |
+| | Project (`.claude/skills/specimen`) | User (`~/.claude/skills/specimen`) | Plugin |
+|---|---|---|---|
+| Who sees it | Everyone who opens that project | You, in every project | You, in every project (or the project, with `--scope project`) |
+| Skill name | `/specimen` | `/specimen` | `/specimen:specimen` |
+| Kit imports from a figure | Short relative path, e.g. `../../.claude/skills/specimen/kit/blob.mjs` | An absolute path, or copy `kit/` next to the figure | Copy `kit/` next to the figure: the plugin lives in a cache folder whose path changes with every update |
+| Good for | A course or a repo of figures that should build anywhere | Trying the skill, one-off figures | Trying the skill, updates with one command |
 
 A figure imports the kit by path, so a project install keeps a figure's build script working for anyone who clones the project. The endocrine talk in the [case study](Case-study-endocrine-system-talk) uses a project install and imports `../../.claude/skills/specimen/kit/*.mjs`.
 

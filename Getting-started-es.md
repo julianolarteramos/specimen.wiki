@@ -21,6 +21,25 @@ En Linux los scripts arrancan Chrome con `--no-sandbox`, y en Windows con `--do-
 
 specimen es una [Agent Skill](https://agentskills.io): una carpeta con `SKILL.md` en la raíz. El repositorio es esa carpeta.
 
+### Como plugin de Claude Code
+
+El repositorio también es un marketplace de plugins llamado `specimen`, con un plugin, `specimen`. En una sesión de Claude Code:
+
+```text
+/plugin marketplace add julianolarteramos/specimen
+/plugin install specimen@specimen
+```
+
+O en un solo paso desde la terminal (Claude Code 2.1.275 o posterior):
+
+```sh
+claude plugin install specimen --marketplace julianolarteramos/specimen
+```
+
+Claude Code antepone el nombre del plugin a sus skills, así que la skill se ejecuta como `/specimen:specimen`; Claude también la carga solo cuando pides una figura anatómica. Para actualizar, ejecuta `/plugin marketplace update specimen` y luego `/plugin update specimen@specimen`: el plugin no tiene una versión fija, así que cada actualización trae el último commit. El plugin copia el repositorio completo, ejemplos incluidos, en la caché de plugins de Claude Code.
+
+El repositorio no tiene `plugin.json`, a propósito: un clon en una carpeta de skills (abajo) sigue cargando como la skill simple `/specimen`.
+
 ### Con la CLI de skills
 
 ```sh
@@ -47,11 +66,12 @@ Para actualizar, `git pull` dentro de esa carpeta. Claude Code detecta skills nu
 
 ### ¿Por proyecto o por usuario?
 
-| | Proyecto (`.claude/skills/specimen`) | Usuario (`~/.claude/skills/specimen`) |
-|---|---|---|
-| Quién la ve | Todos los que abren ese proyecto | Tú, en todos tus proyectos |
-| Importar el kit desde una figura | Ruta relativa corta, p. ej. `../../.claude/skills/specimen/kit/blob.mjs` | Ruta absoluta, o copiar `kit/` junto a la figura |
-| Sirve para | Un curso o un repositorio de figuras que debe construirse en cualquier máquina | Probar la skill, figuras sueltas |
+| | Proyecto (`.claude/skills/specimen`) | Usuario (`~/.claude/skills/specimen`) | Plugin |
+|---|---|---|---|
+| Quién la ve | Todos los que abren ese proyecto | Tú, en todos tus proyectos | Tú, en todos tus proyectos (o el proyecto, con `--scope project`) |
+| Nombre de la skill | `/specimen` | `/specimen` | `/specimen:specimen` |
+| Importar el kit desde una figura | Ruta relativa corta, p. ej. `../../.claude/skills/specimen/kit/blob.mjs` | Ruta absoluta, o copiar `kit/` junto a la figura | Copiar `kit/` junto a la figura: el plugin vive en una carpeta de caché cuya ruta cambia con cada actualización |
+| Sirve para | Un curso o un repositorio de figuras que debe construirse en cualquier máquina | Probar la skill, figuras sueltas | Probar la skill, actualizarla con un comando |
 
 Las figuras importan el kit por ruta; con la instalación por proyecto, el script de una figura sigue funcionando para cualquiera que clone el proyecto. La charla del [caso de estudio](Case-study-endocrine-system-talk) usa instalación por proyecto e importa `../../.claude/skills/specimen/kit/*.mjs`.
 
