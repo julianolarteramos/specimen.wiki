@@ -47,6 +47,8 @@ Todas las imágenes son las páginas claras de los ejemplos, capturadas con los 
 | **Corazón, pericardio.** El campo del órgano engrosado 3,5 unidades y dibujado al final como un velo. | **Riñón, corte coronal.** Corteza, pirámides, cálices y pelvis en la grasa del seno; la suprarrenal cortada muestra corteza y médula. |
 | [![Cerebro, hemisferio izquierdo](https://raw.githubusercontent.com/julianolarteramos/specimen/main/.github/assets/brain.webp)](https://julianolarteramos.github.io/specimen/brain.html) | [![Hígado](https://raw.githubusercontent.com/julianolarteramos/specimen/main/.github/assets/liver.webp)](https://julianolarteramos.github.io/specimen/liver.html) |
 | **Cerebro, hemisferio izquierdo.** Circunvoluciones talladas por un campo de banda limitada, la cisura lateral y el surco central, las folias del cerebelo. | **Hígado.** Lóbulos, ligamento falciforme, vesícula biliar, vasos del hilio y vena cava inferior. |
+| [![Sistema endocrino](https://raw.githubusercontent.com/julianolarteramos/specimen/main/.github/assets/endocrine.webp)](https://julianolarteramos.github.io/specimen/endocrine-es.html) | |
+| **Sistema endocrino.** Las glándulas, vasos y nervios de un medio torso cortado en el plano coronal, con la respuesta al estrés en bucle: adrenalina rápida, cortisol lento y el freno del cortisol. En [inglés](https://julianolarteramos.github.io/specimen/endocrine.html) y en español; ver [el ejemplo](Example-Endocrine). | |
 
 ## Qué trae
 
@@ -77,7 +79,7 @@ Las páginas en español son estas cuatro: esta, [Primeros pasos](Getting-starte
 - [Tissue palette and craft](Tissue-palette-and-craft)
 
 **Ejemplos**
-- [Ejemplos](Examples-es): [Heart](Example-Heart), [Kidney](Example-Kidney), [Brain](Example-Brain), [Liver](Example-Liver).
+- [Ejemplos](Examples-es): [Heart](Example-Heart), [Kidney](Example-Kidney), [Brain](Example-Brain), [Liver](Example-Liver), [Sistema endocrino](Example-Endocrine).
 - [Case study: endocrine system talk](Case-study-endocrine-system-talk): una presentación de clase de 48 pasos dibujada con specimen.
 
 **Calidad y operación**

@@ -47,6 +47,8 @@ All images are the light pages of the shipped examples, captured with the skill'
 | **Heart, pericardium.** The organ field grown by 3.5 units and drawn last as a veil. | **Kidney, coronal section.** Cortex, pyramids, calyces and pelvis in sinus fat; the adrenal cut to show cortex and medulla. |
 | [![Brain, left hemisphere](https://raw.githubusercontent.com/julianolarteramos/specimen/main/.github/assets/brain.webp)](https://julianolarteramos.github.io/specimen/brain.html) | [![Liver](https://raw.githubusercontent.com/julianolarteramos/specimen/main/.github/assets/liver.webp)](https://julianolarteramos.github.io/specimen/liver.html) |
 | **Brain, left hemisphere.** Gyri carved by a band-limited field, the lateral fissure and central sulcus, cerebellar folia. | **Liver.** Lobes, falciform ligament, gallbladder, porta vessels and the inferior vena cava. |
+| [![Endocrine system](https://raw.githubusercontent.com/julianolarteramos/specimen/main/.github/assets/endocrine.webp)](https://julianolarteramos.github.io/specimen/endocrine.html) | |
+| **Endocrine system.** The glands, vessels and nerves of a half torso cut on the coronal plane, playing the stress response on a loop: adrenaline fast, cortisol slow, and the cortisol brake. In English and [Spanish](https://julianolarteramos.github.io/specimen/endocrine-es.html); see [the example](Example-Endocrine). | |
 
 ## What is in the box
 
@@ -75,7 +77,7 @@ All images are the light pages of the shipped examples, captured with the skill'
 - [Tissue palette and craft](Tissue-palette-and-craft)
 
 **Examples**
-- [Examples overview](Examples): [Heart](Example-Heart), [Kidney](Example-Kidney), [Brain](Example-Brain), [Liver](Example-Liver).
+- [Examples overview](Examples): [Heart](Example-Heart), [Kidney](Example-Kidney), [Brain](Example-Brain), [Liver](Example-Liver), [Endocrine system](Example-Endocrine).
 - [Case study: endocrine system talk](Case-study-endocrine-system-talk): a 48-step class presentation drawn with specimen.
 
 **Quality and operations**
