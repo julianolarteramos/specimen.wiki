@@ -1,0 +1,1 @@
+specimen is MIT-licensed, a fork of [Anatomy](https://github.com/wheresryan22/anatomy) by Ryan (MIT). © 2026 Ryan · © 2026 Julián Olarte. This wiki describes `main` at `19c9787`. [Repository](https://github.com/julianolarteramos/specimen) · [Demo](https://julianolarteramos.github.io/specimen/) · [Issues](https://github.com/julianolarteramos/specimen/issues)
