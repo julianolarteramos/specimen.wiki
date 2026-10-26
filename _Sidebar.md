@@ -11,6 +11,7 @@
 - [Kit: audit, organic mode](Kit-reference-audit-organic-mode)
 - [Field splitter](Field-splitter)
 - [Sections and veils](Sections-and-veils)
+- [Assemblies](Assemblies)
 - [Tissue palette and craft](Tissue-palette-and-craft)
 
 **Examples**
@@ -20,6 +21,7 @@
 - [Brain](Example-Brain)
 - [Liver](Example-Liver)
 - [Endocrine system](Example-Endocrine)
+- [Central nervous system](Example-Nervous-System)
 - [Case study: endocrine talk](Case-study-endocrine-system-talk)
 
 **Quality**

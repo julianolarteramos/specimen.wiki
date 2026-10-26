@@ -74,10 +74,11 @@ All images are the light pages of the shipped examples, captured with the skill'
 - [Kit reference: audit in organic mode](Kit-reference-audit-organic-mode)
 - [Field splitter](Field-splitter)
 - [Sections and veils](Sections-and-veils)
+- [Assemblies](Assemblies): parts that hide, pull apart, peel and cut.
 - [Tissue palette and craft](Tissue-palette-and-craft)
 
 **Examples**
-- [Examples overview](Examples): [Heart](Example-Heart), [Kidney](Example-Kidney), [Brain](Example-Brain), [Liver](Example-Liver), [Endocrine system](Example-Endocrine).
+- [Examples overview](Examples): [Heart](Example-Heart), [Kidney](Example-Kidney), [Brain](Example-Brain), [Liver](Example-Liver), [Endocrine system](Example-Endocrine), [Central nervous system](Example-Nervous-System).
 - [Case study: endocrine system talk](Case-study-endocrine-system-talk): a 48-step class presentation drawn with specimen.
 
 **Quality and operations**
